@@ -1,2 +1,2 @@
 Welcome to the IridiumSkyblock wiki!
-Peaches is ### dum dum
+This wiki is currently being reworked.

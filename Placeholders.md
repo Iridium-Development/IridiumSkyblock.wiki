@@ -5,6 +5,8 @@
 
 If you have **PlaceholderAPI** installed, you need to wrap the placeholder with percentage signs, here's an example: `%iridiumskyblock_island_value%` and if you are using **MVdWPlaceholderAPI,** you need to wrap the placeholder with a curly bracket, here's an example: `{iridiumskyblock_island_value}`.
 
+***Important Note:*** **There are no ecloud extensions for IridiumSkyblock in PlaceholderAPI. This simply means that you *don't* have to do `/papi ecloud download <extension>`. The placeholders will simply work. Doing the command might even *break* the placeholders. You have been warned.**
+
 
 
 |Placeholder   |   Description| 

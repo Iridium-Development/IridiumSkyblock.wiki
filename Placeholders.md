@@ -1,6 +1,3 @@
-# Placeholders
-------------
-
 ### Please install [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) or [MVdWPlaceholderAPI](https://www.spigotmc.org/resources/mvdwplaceholderapi.11182/) to use these placeholders.  
 
 If you have **PlaceholderAPI** installed, you need to wrap the placeholder with percentage signs, here's an example: `%iridiumskyblock_island_value%` and if you are using **MVdWPlaceholderAPI,** you need to wrap the placeholder with a curly bracket, here's an example: `{iridiumskyblock_island_value}`.

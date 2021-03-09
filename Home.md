@@ -18,6 +18,7 @@ However, it can hook into some soft dependencies to make your experience even be
 *   WorldEdit
 *   PlaceholderAPI
 *   MVdWPlaceholderAPI
+*   RoseStacker
 *   WildStacker
 *   EpicSpawners
 *   UltimateStacker

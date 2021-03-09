@@ -7,7 +7,7 @@
 <li><a href="FAQ">FAQ</a></li>
 <li><a href="API">API</a></li>
 <li><a href="Commands-and-Permissions">Commands and Permissions</a></li>
-<li><a href="Multiversion-Materials">Multiversion Materials</a></li>
+<li><a href="https://toolkit.savagelabs.net/tools/xmaterial">Multiversion Materials</a></li>
 <li><a href="Placeholders">Placeholders</a></li>
 <li>
 <a href="Getting-Started">Configurations</a>

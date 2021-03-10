@@ -11,7 +11,7 @@ Please, if you find any bug please report it to the "**Issues**" section or join
 
 This plugin only has one hard dependency(needed to make the plugin work):
 
-*   Vault\ (dependency for /is shop and /is bank)
+*   Vault (dependency for /is shop and /is bank)
 
 However, it can hook into some soft dependencies to make your experience even better. These include:
 

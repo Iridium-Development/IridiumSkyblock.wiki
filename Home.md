@@ -9,7 +9,7 @@ Please, if you find any bug please report it to the "**Issues**" section or join
 
 # [](#getting-started)Getting Started
 
-This plugin only has one hard dependency(needed to make the plugin work):
+This plugin only has one hard dependency (needed to make the plugin work):
 
 *   Vault (dependency for /is shop and /is bank)
 

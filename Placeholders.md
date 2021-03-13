@@ -27,5 +27,6 @@ If you have **PlaceholderAPI** installed, you need to wrap the placeholder with 
 |iridiumskyblock_island_top_owner_#|This will return the name of the owner of the top # island. (Please replace # with a number)
 |iridiumskyblock_island_top_value_#|This will return the top # island's value. (Please replace # with a number)
 |iridiumskyblock_island_top_level_#|This will return the top # island's level. (Please replace # with a number)
-|island_upgrade_*upgrade name*_level|This will return the island upgrade's current level. (Please replace *upgrade name* with the name of the upgrade)
+|iridiumskyblock_island_upgrade_*upgrade name*_level|This will return the island upgrade's current level. (Please replace *upgrade name* with the name of the upgrade)
+|iridiumskyblock_island_upgrade_size_dimensions|This will return the dimensions of your size (e.g. 200x200)
 

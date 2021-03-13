@@ -12,6 +12,7 @@ If you have **PlaceholderAPI** installed, you need to wrap the placeholder with 
 |iridiumskyblock_island_level|This will return the island's total level.
 |iridiumskyblock_island_rank|This will return the island's rank in the island top.
 |iridiumskyblock_island_name|This will return the island's name.
+|iridiumskyblock_island_owner|This will return the island owner's name.
 |iridiumskyblock_island_members|This will return how many members an island has.
 |iridiumskyblock_island_members_online|This will return how many members of an island is online.
 |iridiumskyblock_island_crystals|This will return the island's total crystals in the bank.
@@ -26,5 +27,5 @@ If you have **PlaceholderAPI** installed, you need to wrap the placeholder with 
 |iridiumskyblock_island_top_owner_#|This will return the name of the owner of the top # island. (Please replace # with a number)
 |iridiumskyblock_island_top_value_#|This will return the top # island's value. (Please replace # with a number)
 |iridiumskyblock_island_top_level_#|This will return the top # island's level. (Please replace # with a number)
-
+|island_upgrade_*upgrade name*_level|This will return the island upgrade's current level. (Please replace *upgrade name* with the name of the upgrade)
 

@@ -179,7 +179,7 @@ after `iridiumskyblock.`. Do not change the formatting. Have Fun.
 
 <td>Toggle your ability to fly</td>
 
-<td>iridiumskyblock.fly</td>
+<td>iridiumskyblock.fly for permanent fly, none with booster</td>
 
 </tr>
 

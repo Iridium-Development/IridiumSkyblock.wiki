@@ -293,7 +293,7 @@ after `iridiumskyblock.`. Do not change the formatting. Have Fun.
 
 </tr>
 
-<td></td>
+<td>-</td>
 
 <td>Allows you to visit private islands</td>
 

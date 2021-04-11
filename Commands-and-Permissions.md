@@ -293,6 +293,14 @@ after `iridiumskyblock.`. Do not change the formatting. Have Fun.
 
 </tr>
 
+<td></td>
+
+<td>Allows you to visit private islands</td>
+
+<td>iridiumskyblock.visitbypass</td>
+
+</tr>
+
 </tbody>
 
 </table>

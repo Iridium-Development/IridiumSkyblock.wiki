@@ -1,7 +1,6 @@
 # [](#introduction)Introduction
 
-Iridium SkyBlock is a next level skyblock plugin that provides the best experience to all users who use this plugin. As this plugin is active and keeps getting new updates there is some possibility of facing bugs.  
-Please, if you find any bug please report it to the "**Issues**" section or join our **Discord**, that you can use even for more help.
+IridiumSkyBlock is a next level skyblock plugin that provides the best experience to all users who use this plugin. Due to the plugin's frequent updates, you may encounter bugs. If you find any, please report it on the [Issues](https://github.com/Iridium-Development/IridiumSkyblock/issues) section or join our **Discord server** if you need help.
 
 <a href="https://discord.gg/6mdyZbuSDk" rel="nofollow">
 <img alt="IridiumSkyblock's Discord" src="https://camo.githubusercontent.com/63ae7f06796745801c27f3f9d3d0b00042d7066b/68747470733a2f2f646973636f72646170702e636f6d2f6173736574732f65343932333539346536393461323135343261343839343731656366666135302e7376673f73616e6974697a653d74727565" width="250&quot;">
@@ -9,11 +8,9 @@ Please, if you find any bug please report it to the "**Issues**" section or join
 
 # [](#getting-started)Getting Started
 
-This plugin only has one hard dependency (needed to make the plugin work):
+To get IridiumSkyblock up and running in your server, you need to install [Vault](https://www.spigotmc.org/resources/vault.34315/). Please note that this is the only hard dependency of the plugin (it will not load without Vault). It is also worth mentioning that the plugin will disable itself if there are any syntax errors, to help you investigate which config files are valid or not, we recommend using [YAML Lint](http://www.yamllint.com) or [YAML Checker](https://yamlchecker.com).
 
-*   Vault (dependency for /is shop and /is bank)
-
-However, it can hook into some soft dependencies to make your experience even better. These include:
+The plugin can also hook into other plugins to provide a better experience. These plugins are **not needed** for the plugin to work. These plugins are:
 
 *   WorldEdit
 *   PlaceholderAPI
@@ -24,7 +21,8 @@ However, it can hook into some soft dependencies to make your experience even be
 *   UltimateStacker
 *   MergedSpawner
 *   Multiverse-Core
-*   Essentials
+*   EssentialsX
 *   EssentialsChat
 *   ChatManager
 *   DeluxeChat
+

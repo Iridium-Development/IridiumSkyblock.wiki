@@ -25,7 +25,7 @@ after `iridiumskyblock.`. Do not change the formatting. Have Fun.
 
 <tr>
 
-<td>/is or /is admin</td>
+<td>/is</td>
 
 <td>Opens the Island GUI</td>
 

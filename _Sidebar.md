@@ -4,7 +4,7 @@
 
 *   [Home](Home)
 *   [FAQ](FAQ)
-*   [API (WIP)](API)
+*   [API](API)
 *   [Commands and Permissions](Commands-and-Permissions)
 *   [Multiversion Materials](https://toolkit.savagelabs.net/tools/xmaterial)
 *   [Placeholders](Placeholders)

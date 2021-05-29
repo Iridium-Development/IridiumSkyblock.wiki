@@ -13,20 +13,21 @@ If you have **PlaceholderAPI** installed, you need to wrap the placeholder with 
 |iridiumskyblock_island_rank|This will return the island's rank in the island top.
 |iridiumskyblock_island_name|This will return the island's name.
 |iridiumskyblock_island_owner|This will return the island owner's name.
-|iridiumskyblock_island_members|This will return how many members an island has.
-|iridiumskyblock_island_members_online|This will return how many members of an island is online.
-|iridiumskyblock_island_crystals|This will return the island's total crystals in the bank.
-|iridiumskyblock_island_bank_vault|This will return the island's total money in the bank.
-|iridiumskyblock_island_bank_experience|This will return the island's total exp in the bank.
-|iridiumskyblock_island_biome|This will return the island's biome.
-|iridiumskyblock_midnight_seconds|This will return how much time *in seconds* is left until missions reset.
-|iridiumskyblock_midnight_minutes|This will return how much time *in minutes* is left until missions reset.
-|iridiumskyblock_midnight_hours|This will return how much time *in hours* is left until missions reset.
-|iridiumskyblock_island_role|This will return the viewer's island role
-|iridiumskyblock_island_top_name_# |This will return the name of the top # island. (Please replace # with a number)
-|iridiumskyblock_island_top_owner_#|This will return the name of the owner of the top # island. (Please replace # with a number)
-|iridiumskyblock_island_top_value_#|This will return the top # island's value. (Please replace # with a number)
-|iridiumskyblock_island_top_level_#|This will return the top # island's level. (Please replace # with a number)
-|iridiumskyblock_island_upgrade_*upgrade name*_level|This will return the island upgrade's current level. (Please replace *upgrade name* with the name of the upgrade)
-|iridiumskyblock_island_upgrade_size_dimensions|This will return the dimensions of your size (e.g. 200x200)
+|iridiumskyblock_island_experience|This will return the amount of experience the island currently has.
+|iridiumskyblock_island_experience_required|This will return how many experience is required for the next level.
+|iridiumskyblock_island_experience_remaining|This will return how much experience is needed to level up.
+|iridiumskyblock_island_bank_experience|This will return the island's total experience in the bank.
+|iridiumskyblock_island_bank_crystals|This will return the island's total amount of crystals in the bank.
+|iridiumskyblock_island_bank_money|This will return the island's total amount of money in the bank.
+|iridiumskyblock_current_island_name|This will return the name of the island you are currently on.
+|iridiumskyblock_current_island_owner|This will return the name of the owner of the island you are currently on.
+|iridiumskyblock_current_island_rank|This will return the rank of the island you are currently on.
+|iridiumskyblock_current_island_level|This will return the level of the island you are currently on.
+|iridiumskyblock_current_island_value |This will return the value of the island you are currently on.
+|iridiumskyblock_cyrrent_island_experience|This will return the experience of the island you are currently on.
+|iridiumskyblock_current_island_experience_required|This will return the experience required to level up on the island you are currently on.
+|iridiumskyblock_current_island_experience_remaining|This will return the experience remaining to level up on the island you are currently on.
+|iridiumskyblock_current_island_bank_experience|This will return the total amount of experience in the bank of the island you are currently on.
+|iridiumskyblock_current_island_bank_crystals|This will return the total amount of crystals in the bank of the island you are currently on.
+|iridiumskyblock_current_island_bank_money|This will return the total amount of crystals in the bank of the island you are currently on.
 

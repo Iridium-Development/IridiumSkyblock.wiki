@@ -14,8 +14,8 @@ If you have **PlaceholderAPI** installed, you need to wrap the placeholder with 
 |iridiumskyblock_island_name|This will return the island's name.
 |iridiumskyblock_island_owner|This will return the island owner's name.
 |iridiumskyblock_island_experience|This will return the amount of experience the island currently has.
-|iridiumskyblock_island_experience_required|This will return how many experience is required for the next level.
-|iridiumskyblock_island_experience_remaining|This will return how much experience is needed to level up.
+|iridiumskyblock_island_experience_required|This will return how much experience is required for the next level.
+|iridiumskyblock_island_experience_remaining|This will return how much remaining experience is needed to level up.
 |iridiumskyblock_island_bank_experience|This will return the island's total experience in the bank.
 |iridiumskyblock_island_bank_crystals|This will return the island's total amount of crystals in the bank.
 |iridiumskyblock_island_bank_money|This will return the island's total amount of money in the bank.
@@ -29,5 +29,5 @@ If you have **PlaceholderAPI** installed, you need to wrap the placeholder with 
 |iridiumskyblock_current_island_experience_remaining|This will return the experience remaining to level up on the island you are currently on.
 |iridiumskyblock_current_island_bank_experience|This will return the total amount of experience in the bank of the island you are currently on.
 |iridiumskyblock_current_island_bank_crystals|This will return the total amount of crystals in the bank of the island you are currently on.
-|iridiumskyblock_current_island_bank_money|This will return the total amount of crystals in the bank of the island you are currently on.
+|iridiumskyblock_current_island_bank_money|This will return the total amount of money in the bank of the island you are currently on.
 

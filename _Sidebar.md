@@ -9,7 +9,7 @@
 *   [Multiversion Materials](https://toolkit.savagelabs.net/tools/xmaterial)
 *   [Placeholders](Placeholders)
 *   [Configurations](Getting-Started)
-    *   [Getting Started](Getting-Started)
+    *   [Getting Started (WIP)](Getting-Started)
     *   [BlockValues.yml (WIP)](BlockValues.yml)
     *   [Boosters.yml (WIP)](Boosters.yml)
     *   [Commands.yml (WIP)](Commands.yml)

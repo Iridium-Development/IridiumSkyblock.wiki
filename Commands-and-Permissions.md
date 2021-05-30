@@ -1,9 +1,4 @@
-You may go into `Commands.json` to edit your permissions. If a command has no permission by  
-default, it will be written as `iridiumskyblock.`  
-Like the create command for instance. It has no permission by default, to give it a permission  
-add a word after `iridiumskyblock.`. ie `iridiumskyblock.create`  
-The same is also true in reverse. If you wish to remove a permission. Just remove the word  
-after `iridiumskyblock.`. Do not change the formatting. Have Fun.
+Commands with an empty permission node means that they are given to players by default; you can give them permission nodes by editing `commands.yml`.
 
 <table role="table">
 
@@ -35,9 +30,9 @@ after `iridiumskyblock.`. Do not change the formatting. Have Fun.
 
 <tr>
 
-<td>/is create</td>
+<td>/is about</td>
 
-<td>Creates a new island</td>
+<td>Displays plugin information./td>
 
 <td>-</td>
 
@@ -45,9 +40,69 @@ after `iridiumskyblock.`. Do not change the formatting. Have Fun.
 
 <tr>
 
-<td>/is invite</td>
+<td>/is bank</td>
 
-<td>Invite a player to your island</td>
+<td>Opens your island bank.</td>
+
+<td>-</td>
+
+</tr>
+
+<tr>
+
+<td>/is blockvalues</td>
+
+<td>Shows the values of blocks.</td>
+
+<td>-</td>
+
+</tr>
+
+<tr>
+
+<td>/is boosters</td>
+
+<td>Shows the Island Boosters Menu</td>
+
+<td>-</td>
+
+</tr>
+
+<tr>
+
+<td>/is border</td>
+
+<td>Changes the island's border colour.</td>
+
+<td>-</td>
+
+</tr>
+
+<tr>
+
+<td>/is bypass</td>
+
+<td>Bypasses island restrictions.</td>
+
+<td>iridiumskyblock.bypass</td>
+
+</tr>
+
+<tr>
+
+<td>/is clearalldata</td>
+
+<td>Resets all player data from the database.</td>
+
+<td>iridiumskyblock.clearalldata</td>
+
+</tr>
+
+<tr>
+
+<td>/is create</td>
+
+<td>Shows the island creation GUI.</td>
 
 <td>-</td>
 
@@ -57,7 +112,7 @@ after `iridiumskyblock.`. Do not change the formatting. Have Fun.
 
 <td>/is delete</td>
 
-<td>Delete your island</td>
+<td>Deletes your island.</td>
 
 <td>-</td>
 
@@ -65,19 +120,89 @@ after `iridiumskyblock.`. Do not change the formatting. Have Fun.
 
 <tr>
 
-<td>/is reload</td>
+<td>/is delwarp</td>
 
-<td>Reload the plugin configurations</td>
+<td>Deletes an island warp.</td>
 
-<td>iridiumskyblock.reload</td>
+<td>-</td>
 
 </tr>
 
 <tr>
 
-<td>/is regen</td>
+<td>/is demote</td>
 
-<td>Regenerate your island</td>
+<td>Demotes a member of your island.</td>
+
+<td></td>
+
+</tr>
+
+<tr>
+
+<td>/is deposit</td>
+
+<td>Deposits into your island bank</td>
+
+<td>-</td>
+
+</tr>
+
+<tr>
+
+<td>/is editwarp</td>
+
+<td>Edits an island warp.</td>
+
+<td></td>
+
+</tr>
+
+<tr>
+
+<td>/is fly</td>
+
+<td>Toggles Island Flight</td>
+
+<td>iridiumskyblock.fly for permanent fly, none with booster</td>
+
+</tr>
+
+<tr>
+
+<td>/is help</td>
+
+<td>Shows you the a list of all commands</td>
+
+<td>-</td>
+
+</tr>
+
+<tr>
+
+<td>/is home</td>
+
+<td>Teleports you to your island home.</td>
+
+<td>-</td>
+
+</tr>
+
+<tr>
+
+<td>/is info</td>
+
+<td>Shows information about the island you're in.</td>
+
+<td>-</td>
+
+</tr>
+
+<tr>
+
+<td>/is invite</td>
+
+<td>Invites a player to join your island.</td>
 
 <td>-</td>
 
@@ -87,7 +212,7 @@ after `iridiumskyblock.`. Do not change the formatting. Have Fun.
 
 <td>/is join</td>
 
-<td>Join another players island</td>
+<td>Joins an island</td>
 
 <td>-</td>
 
@@ -95,19 +220,9 @@ after `iridiumskyblock.`. Do not change the formatting. Have Fun.
 
 <tr>
 
-<td>/is missions</td>
+<td>/is kick</td>
 
-<td>Opens the missions GUI</td>
-
-<td>-</td>
-
-</tr>
-
-<tr>
-
-<td>/is upgrade</td>
-
-<td>Opens the upgrades GUI</td>
+<td>Kicks a player from your island.</td>
 
 <td>-</td>
 
@@ -115,19 +230,9 @@ after `iridiumskyblock.`. Do not change the formatting. Have Fun.
 
 <tr>
 
-<td>/is booster</td>
+<td>/is leave</td>
 
-<td>Opens the booster GUI</td>
-
-<td>-</td>
-
-</tr>
-
-<tr>
-
-<td>/is crystals</td>
-
-<td>Shows you how many crystals you have</td>
+<td>Leave the island.</td>
 
 <td>-</td>
 
@@ -135,31 +240,21 @@ after `iridiumskyblock.`. Do not change the formatting. Have Fun.
 
 <tr>
 
-<td>/is givecrystals</td>
+<td>/is level or /is experience</td>
 
-<td>Gives a player island crystals</td>
+<td>Displays island level/experience.</td>
 
-<td>iridiumskyblock.givecrystals</td>
-
-</tr>
-
-<tr>
-
-<td>/is givebooster</td>
-
-<td>Gives a player booster</td>
-
-<td>...</td>
+<td>-</td>
 
 </tr>
 
 <tr>
 
-<td>/is removecrystals</td>
+<td>/is logs</td>
 
-<td>Removes an islands crystals</td>
+<td>Opens the island's transaction logs GUI</td>
 
-<td>iridiumskyblock.removecrystals</td>
+<td>-</td>
 
 </tr>
 
@@ -175,19 +270,17 @@ after `iridiumskyblock.`. Do not change the formatting. Have Fun.
 
 <tr>
 
-<td>/is fly</td>
+<td>/is missions</td>
 
-<td>Toggle your ability to fly</td>
+<td>View your island missions.</td>
 
-<td>iridiumskyblock.fly for permanent fly, none with booster</td>
+<td>-</td>
 
 </tr>
 
-<tr>
+<td>/is permissions</td>
 
-<td>/is about</td>
-
-<td>Shows you plugin infomation</td>
+<td>Edit your island members' permissions.</td>
 
 <td>-</td>
 
@@ -195,9 +288,19 @@ after `iridiumskyblock.`. Do not change the formatting. Have Fun.
 
 <tr>
 
-<td>/is warps</td>
+<td>/is position</td>
 
-<td>Shows you your plugin warps</td>
+<td>Set the corner position of the schematic.</td>
+
+<td>iridiumskyblock.schematic</td>
+
+</tr>
+
+<tr>
+
+<td>/is private</td>
+
+<td>Makes your island private.</td>
 
 <td>-</td>
 
@@ -205,9 +308,17 @@ after `iridiumskyblock.`. Do not change the formatting. Have Fun.
 
 <tr>
 
-<td>/is setwarps</td>
+<td>/is promote</td>
 
-<td>Sets a new Island warp</td>
+<td>Promotes an island member.</td>
+
+<td>-</td>
+</tr>
+<tr>
+
+<td>/is public</td>
+
+<td>Makes your island public.</td>
 
 <td>-</td>
 
@@ -215,9 +326,29 @@ after `iridiumskyblock.`. Do not change the formatting. Have Fun.
 
 <tr>
 
-<td>/is value</td>
+<td>/is recalc</td>
 
-<td>Shows you your island value</td>
+<td>Recalculates all island values</td>
+
+<td>iridiumskyblock.recalculate</td>
+
+</tr>
+
+<tr>
+
+<td>/is reload</td>
+
+<td>Reloads the plugin configurations</td>
+
+<td>iridiumskyblock.reload</td>
+
+</tr>
+
+<tr>
+
+<td>/is rewards</td>
+
+<td>Claims your Island Rewards</td>
 
 <td>-</td>
 
@@ -225,59 +356,19 @@ after `iridiumskyblock.`. Do not change the formatting. Have Fun.
 
 <tr>
 
-<td>/is bypass</td>
+<td>/is saveschematic</td>
 
-<td>Bypass island restrictions</td>
+<td>Creates a schematic using the selected area.</td>
 
-<td>iridiumskyblock.bypass</td>
-
-</tr>
-
-<tr>
-
-<td>/is coop</td>
-
-<td>Give player permissions to edit your island</td>
-
-<td>-</td>
+<td>iridiumskyblock.schematic</td>
 
 </tr>
 
 <tr>
 
-<td>/is uncoop</td>
+<td>/is setwarp</td>
 
-<td>Remove players permissions to edit your island</td>
-
-<td>-</td>
-
-</tr>
-
-<tr>
-
-<td>/is bank</td>
-
-<td>Open the bank gui</td>
-
-<td>-</td>
-
-</tr>
-
-<tr>
-
-<td>/is biome</td>
-
-<td>Open the biome gui</td>
-
-<td>-</td>
-
-</tr>
-
-<tr>
-
-<td>/is chat</td>
-
-<td>Talk to your island members</td>
+<td>Creates an island warp.</td>
 
 <td>-</td>
 
@@ -287,19 +378,112 @@ after `iridiumskyblock.`. Do not change the formatting. Have Fun.
 
 <td>/is shop</td>
 
-<td>Open the island shop</td>
+<td>Opens the island shop.</td>
 
 <td>-</td>
 
 </tr>
 
+<tr>
+
+<td>/is top</td>
+
+<td>Displays the top islands.</td>
+
 <td>-</td>
 
-<td>Allows you to visit private islands</td>
+</tr>
 
-<td>iridiumskyblock.visitbypass</td>
+<tr>
+
+<td>/is transfer</td>
+
+<td>Transfers island ownership to another player.</td>
+
+<td>-</td>
 
 </tr>
+
+<tr>
+
+<td>/is trust</td>
+
+<td>View your trusted members.</td>
+
+<td>-</td>
+
+</tr>
+
+<tr>
+
+<td>/is uninvite</td>
+
+<td>Revokes an invitation to your island.</td>
+
+<td>-</td>
+
+</tr>
+
+<tr>
+
+<td>/is untrust</td>
+
+<td>Removes a player from the trust list.</td>
+
+<td>-</td>
+
+</tr>
+
+<tr>
+
+<td>/is upgrades</td>
+
+<td>Opens the Islad Upgrades menu.</td>
+
+<td>-</td>
+
+</tr>
+
+<tr>
+
+<td>/is valu</td>
+
+<td>Views your island value.</td>
+
+<td>-</td>
+
+</tr>
+
+<tr>
+
+<td>/is visit</td>
+
+<td>Visits another player's island.</td>
+
+<td>-</td>
+
+</tr>
+
+<tr>
+
+<td>/is warp</td>
+
+<td>Opens the island warps menu.</td>
+
+<td>-</td>
+
+</tr>
+
+<tr>
+
+<td>/is withdraw</td>
+
+<td>Withdraws from your island bank.</td>
+
+<td>-</td>
+
+</tr>
+
 
 </tbody>
 

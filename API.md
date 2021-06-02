@@ -7,7 +7,7 @@
 ```xml
 <dependency>
     <groupId>com.iridium</groupId>
-    <artifactId>IridiumColorAPI</artifactId>
+    <artifactId>IridiumSkyblock</artifactId>
     <version>LATEST</version>
 </dependency>
 ```

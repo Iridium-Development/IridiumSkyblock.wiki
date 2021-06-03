@@ -25,7 +25,7 @@ dependencies {
 </dependency>
 ```
 
-To access the IridiumSkyblock API please use the [IridiumSkyblockAPI](https://github.com/Iridium-Development/IridiumSkyblock/blob/master/plugin/src/main/java/com/iridium/iridiumskyblock/api/IridiumSkyblockAPI.java) class
+To access the IridiumSkyblock API please use the [IridiumSkyblockAPI](https://github.com/Iridium-Development/IridiumSkyblock/blob/master/src/main/java/com/iridium/iridiumskyblock/api/IridiumSkyblockAPI.java) class
 
 How to register my own Island Permission
 ```java
@@ -54,7 +54,7 @@ How to get if a permission is allowed for a user
 ```java
 /**
 This is getting the permission object assosiated with the Key "blockBreak"
-If you are using a permission you created yourself use the key you provided otherwise you can see a list [here](https://github.com/Iridium-Development/IridiumSkyblock/blob/master/plugin/src/main/java/com/iridium/iridiumskyblock/IridiumSkyblock.java#L401)
+If you are using a permission you created yourself use the key you provided otherwise you can see a list [here](https://github.com/Iridium-Development/IridiumSkyblock/blob/master/src/main/java/com/iridium/iridiumskyblock/IridiumSkyblock.java#L401)
 */
 Optional<Permission> permission = IridiumSkyblockAPI.getInstance().getPermission("blockBreak");
 

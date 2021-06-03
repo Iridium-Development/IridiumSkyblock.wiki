@@ -1,10 +1,23 @@
+# Adding the dependency
+## Gradle (Kotlin DSL)
+```kotlin
+repositories {
+    maven("https://nexus.savagelabs.net/repository/maven-releases/")
+}
+
+dependencies {
+    // Replace this version with the latest one
+    compileOnly("com.iridium", "IridiumSkyblock", "LATEST")
+}
+```
+
+## Maven
 ```xml
 <repository>
     <id>savagelabs</id>
     <url>https://nexus.savagelabs.net/repository/maven-releases/</url>
 </repository>
-```
-```xml
+...
 <dependency>
     <groupId>com.iridium</groupId>
     <artifactId>IridiumSkyblock</artifactId>

@@ -24,7 +24,7 @@ If you have **PlaceholderAPI** installed, you need to wrap the placeholder with 
 |iridiumskyblock_current_island_rank|This will return the rank of the island you are currently on.
 |iridiumskyblock_current_island_level|This will return the level of the island you are currently on.
 |iridiumskyblock_current_island_value |This will return the value of the island you are currently on.
-|iridiumskyblock_cyrrent_island_experience|This will return the experience of the island you are currently on.
+|iridiumskyblock_current_island_experience|This will return the experience of the island you are currently on.
 |iridiumskyblock_current_island_experience_required|This will return the experience required to level up on the island you are currently on.
 |iridiumskyblock_current_island_experience_remaining|This will return the experience remaining to level up on the island you are currently on.
 |iridiumskyblock_current_island_bank_experience|This will return the total amount of experience in the bank of the island you are currently on.

@@ -25,9 +25,12 @@ dependencies {
 </dependency>
 ```
 
-To access the IridiumSkyblock API please use the [IridiumSkyblockAPI](https://github.com/Iridium-Development/IridiumSkyblock/blob/master/src/main/java/com/iridium/iridiumskyblock/api/IridiumSkyblockAPI.java) class
+To access the IridiumSkyblock API please use the IridiumSkyblockAPI class here https://github.com/Iridium-Development/IridiumSkyblock/blob/master/src/main/java/com/iridium/iridiumskyblock/api/IridiumSkyblockAPI.java
 
-How to register my own Island Permission
+# How to register my own Island Permission
+
+***
+
 ```java
 /** 
 Create the Permission Object
@@ -50,13 +53,14 @@ The second is a unique string we use to identify this permission
 IridiumSkyblockAPI.getInstance().addPermission(myPermission, "myPermission");
 ```
 
-How to get if a permission is allowed for a user
+# How to get if a permission is allowed for a user
+***
+
 ```java
 /**
-This is getting the permission object assosiated with the Key "blockBreak"
-If you are using a permission you created yourself use the key you provided otherwise you can see a list [here](https://github.com/Iridium-Development/IridiumSkyblock/blob/master/src/main/java/com/iridium/iridiumskyblock/IridiumSkyblock.java#L401)
+This is getting the permission object assosiated with the Key "myPermission" This is the key you created yourself in the example above
 */
-Optional<Permission> permission = IridiumSkyblockAPI.getInstance().getPermission("blockBreak");
+Optional<Permission> permission = IridiumSkyblockAPI.getInstance().getPermission("myPermission");
 
 /**
 Here we are getting if the user has access to this permission
@@ -67,5 +71,12 @@ And finally we have the Permission Key
 
 This will return if they player has access to break blocks taking if the user is bypassed into account
 */
-boolean canBreakBlocks = IridiumSkyblockAPI.getInstance().getIslandPermission(island, user, permission.get(), "blockBreak");
+boolean hasPermission = IridiumSkyblockAPI.getInstance().getIslandPermission(island, user, permission.get(), "myPermission");
+
+/**
+If you are not getting a permission you created yourself you can get if a user has access using the following, In this example we are getting if the user has access to break blocks, You can see a list of acceptable PermissionTypes here https://github.com/Iridium-Development/IridiumSkyblock/blob/master/src/main/java/com/iridium/iridiumskyblock/PermissionType.java
+*/
+
+boolean canBreakBlocks = IridiumSkyblockAPI.getInstance().getIslandPermission(island, user, PermissionType.BLOCK_BREAK);
+
 ```

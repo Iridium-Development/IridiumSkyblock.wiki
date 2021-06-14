@@ -1,4 +1,4 @@
-Commands with an empty permission node means that they are given to players by default; you can give them permission nodes by editing `commands.yml`.
+Commands with an empty permission node means that they are given to players by default; this means that you don't have to give players any permission nodes for them to work. If you want to give them a permission node, you can do so by editing `commands.yml`.
 
 <table role="table">
 

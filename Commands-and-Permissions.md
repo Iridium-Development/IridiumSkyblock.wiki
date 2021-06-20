@@ -22,7 +22,7 @@ Commands with an empty permission node means that they are given to players by d
 
 <td>/is</td>
 
-<td>Opens the Island GUI</td>
+<td>Opens the main Island GUI</td>
 
 <td>-</td>
 
@@ -32,7 +32,7 @@ Commands with an empty permission node means that they are given to players by d
 
 <td>/is about</td>
 
-<td>Displays plugin information./td>
+<td>Displays plugin information</td>
 
 <td>-</td>
 
@@ -42,7 +42,7 @@ Commands with an empty permission node means that they are given to players by d
 
 <td>/is bank</td>
 
-<td>Opens your island bank.</td>
+<td>Opens the Island bank</td>
 
 <td>-</td>
 
@@ -52,7 +52,7 @@ Commands with an empty permission node means that they are given to players by d
 
 <td>/is blockvalues</td>
 
-<td>Shows the values of blocks.</td>
+<td>Shows the values of blocks</td>
 
 <td>-</td>
 
@@ -62,7 +62,7 @@ Commands with an empty permission node means that they are given to players by d
 
 <td>/is boosters</td>
 
-<td>Shows the Island Boosters Menu</td>
+<td>Opens the Island booster GUI</td>
 
 <td>-</td>
 
@@ -72,7 +72,7 @@ Commands with an empty permission node means that they are given to players by d
 
 <td>/is border</td>
 
-<td>Changes the island's border colour.</td>
+<td>Changes the Island's border color</td>
 
 <td>-</td>
 
@@ -82,7 +82,7 @@ Commands with an empty permission node means that they are given to players by d
 
 <td>/is bypass</td>
 
-<td>Bypasses island restrictions.</td>
+<td>Bypasses island restrictions like permissions</td>
 
 <td>iridiumskyblock.bypass</td>
 
@@ -92,7 +92,7 @@ Commands with an empty permission node means that they are given to players by d
 
 <td>/is clearalldata</td>
 
-<td>Resets all player data from the database.</td>
+<td>Irreversibly removes all data from the database</td>
 
 <td>iridiumskyblock.clearalldata</td>
 
@@ -102,7 +102,7 @@ Commands with an empty permission node means that they are given to players by d
 
 <td>/is create</td>
 
-<td>Shows the island creation GUI.</td>
+<td>Shows the Island creation GUI</td>
 
 <td>-</td>
 
@@ -112,7 +112,7 @@ Commands with an empty permission node means that they are given to players by d
 
 <td>/is delete</td>
 
-<td>Deletes your island.</td>
+<td>Deletes the Island</td>
 
 <td>-</td>
 
@@ -122,7 +122,7 @@ Commands with an empty permission node means that they are given to players by d
 
 <td>/is delwarp</td>
 
-<td>Deletes an island warp.</td>
+<td>Deletes an Island warp</td>
 
 <td>-</td>
 
@@ -132,7 +132,7 @@ Commands with an empty permission node means that they are given to players by d
 
 <td>/is demote</td>
 
-<td>Demotes a member of your island.</td>
+<td>Demotes a member of the Island.</td>
 
 <td></td>
 
@@ -142,7 +142,7 @@ Commands with an empty permission node means that they are given to players by d
 
 <td>/is deposit</td>
 
-<td>Deposits into your island bank</td>
+<td>Deposits into the Island bank</td>
 
 <td>-</td>
 
@@ -152,7 +152,7 @@ Commands with an empty permission node means that they are given to players by d
 
 <td>/is editwarp</td>
 
-<td>Edits an island warp.</td>
+<td>Edits an Island warp</td>
 
 <td></td>
 
@@ -162,7 +162,7 @@ Commands with an empty permission node means that they are given to players by d
 
 <td>/is fly</td>
 
-<td>Toggles Island Flight</td>
+<td>Toggles Island flight</td>
 
 <td>iridiumskyblock.fly for permanent fly, none with booster</td>
 
@@ -172,7 +172,7 @@ Commands with an empty permission node means that they are given to players by d
 
 <td>/is help</td>
 
-<td>Shows you the a list of all commands</td>
+<td>Shows a list of all commands</td>
 
 <td>-</td>
 
@@ -182,7 +182,7 @@ Commands with an empty permission node means that they are given to players by d
 
 <td>/is home</td>
 
-<td>Teleports you to your island home.</td>
+<td>Teleports to the Island home</td>
 
 <td>-</td>
 
@@ -192,7 +192,7 @@ Commands with an empty permission node means that they are given to players by d
 
 <td>/is info</td>
 
-<td>Shows information about the island you're in.</td>
+<td>Shows information about the current Island</td>
 
 <td>-</td>
 
@@ -202,7 +202,7 @@ Commands with an empty permission node means that they are given to players by d
 
 <td>/is invite</td>
 
-<td>Invites a player to join your island.</td>
+<td>Invites a player to join the Island</td>
 
 <td>-</td>
 
@@ -222,7 +222,7 @@ Commands with an empty permission node means that they are given to players by d
 
 <td>/is kick</td>
 
-<td>Kicks a player from your island.</td>
+<td>Kicks a player from the Island</td>
 
 <td>-</td>
 
@@ -232,7 +232,7 @@ Commands with an empty permission node means that they are given to players by d
 
 <td>/is leave</td>
 
-<td>Leave the island.</td>
+<td>Leave the Island</td>
 
 <td>-</td>
 
@@ -252,7 +252,7 @@ Commands with an empty permission node means that they are given to players by d
 
 <td>/is logs</td>
 
-<td>Opens the island's transaction logs GUI</td>
+<td>Opens the Island's transaction logs GUI</td>
 
 <td>-</td>
 
@@ -262,7 +262,7 @@ Commands with an empty permission node means that they are given to players by d
 
 <td>/is members</td>
 
-<td>View your island members</td>
+<td>View the Island members</td>
 
 <td>-</td>
 
@@ -272,7 +272,7 @@ Commands with an empty permission node means that they are given to players by d
 
 <td>/is missions</td>
 
-<td>View your island missions.</td>
+<td>View the Island missions</td>
 
 <td>-</td>
 
@@ -280,7 +280,7 @@ Commands with an empty permission node means that they are given to players by d
 
 <td>/is permissions</td>
 
-<td>Edit your island members' permissions.</td>
+<td>Edit the Island members' permissions</td>
 
 <td>-</td>
 
@@ -290,7 +290,7 @@ Commands with an empty permission node means that they are given to players by d
 
 <td>/is position</td>
 
-<td>Set the corner position of the schematic.</td>
+<td>Set the corner position of a schematic</td>
 
 <td>iridiumskyblock.schematic</td>
 
@@ -300,7 +300,7 @@ Commands with an empty permission node means that they are given to players by d
 
 <td>/is private</td>
 
-<td>Makes your island private.</td>
+<td>Makes the Island private</td>
 
 <td>-</td>
 
@@ -310,7 +310,7 @@ Commands with an empty permission node means that they are given to players by d
 
 <td>/is promote</td>
 
-<td>Promotes an island member.</td>
+<td>Promotes an island member</td>
 
 <td>-</td>
 </tr>
@@ -318,7 +318,7 @@ Commands with an empty permission node means that they are given to players by d
 
 <td>/is public</td>
 
-<td>Makes your island public.</td>
+<td>Makes the Island public</td>
 
 <td>-</td>
 
@@ -348,7 +348,7 @@ Commands with an empty permission node means that they are given to players by d
 
 <td>/is rewards</td>
 
-<td>Claims your Island Rewards</td>
+<td>Opens the Island reward GUI</td>
 
 <td>-</td>
 
@@ -358,7 +358,7 @@ Commands with an empty permission node means that they are given to players by d
 
 <td>/is saveschematic</td>
 
-<td>Creates a schematic using the selected area.</td>
+<td>Creates a schematic using the selected area from /is pos</td>
 
 <td>iridiumskyblock.schematic</td>
 
@@ -368,7 +368,7 @@ Commands with an empty permission node means that they are given to players by d
 
 <td>/is setwarp</td>
 
-<td>Creates an island warp.</td>
+<td>Creates an Island warp</td>
 
 <td>-</td>
 
@@ -378,7 +378,7 @@ Commands with an empty permission node means that they are given to players by d
 
 <td>/is shop</td>
 
-<td>Opens the island shop.</td>
+<td>Opens the Island shop</td>
 
 <td>-</td>
 
@@ -388,7 +388,7 @@ Commands with an empty permission node means that they are given to players by d
 
 <td>/is top</td>
 
-<td>Displays the top islands.</td>
+<td>Displays the top Islands</td>
 
 <td>-</td>
 
@@ -398,7 +398,7 @@ Commands with an empty permission node means that they are given to players by d
 
 <td>/is transfer</td>
 
-<td>Transfers island ownership to another player.</td>
+<td>Transfers Island ownership to another player</td>
 
 <td>-</td>
 
@@ -408,7 +408,7 @@ Commands with an empty permission node means that they are given to players by d
 
 <td>/is trust</td>
 
-<td>View your trusted members.</td>
+<td>View the trusted members</td>
 
 <td>-</td>
 
@@ -418,7 +418,7 @@ Commands with an empty permission node means that they are given to players by d
 
 <td>/is uninvite</td>
 
-<td>Revokes an invitation to your island.</td>
+<td>Revokes an invitation to the Island</td>
 
 <td>-</td>
 
@@ -428,7 +428,7 @@ Commands with an empty permission node means that they are given to players by d
 
 <td>/is untrust</td>
 
-<td>Removes a player from the trust list.</td>
+<td>Removes a player from the list of trusted players</td>
 
 <td>-</td>
 
@@ -438,7 +438,7 @@ Commands with an empty permission node means that they are given to players by d
 
 <td>/is upgrades</td>
 
-<td>Opens the Islad Upgrades menu.</td>
+<td>Opens the Islad upgrades GUI</td>
 
 <td>-</td>
 
@@ -446,9 +446,9 @@ Commands with an empty permission node means that they are given to players by d
 
 <tr>
 
-<td>/is valu</td>
+<td>/is value</td>
 
-<td>Views your island value.</td>
+<td>Shows the Island value</td>
 
 <td>-</td>
 
@@ -458,7 +458,7 @@ Commands with an empty permission node means that they are given to players by d
 
 <td>/is visit</td>
 
-<td>Visits another player's island.</td>
+<td>Visits another player's Island</td>
 
 <td>-</td>
 
@@ -468,7 +468,7 @@ Commands with an empty permission node means that they are given to players by d
 
 <td>/is warp</td>
 
-<td>Opens the island warps menu.</td>
+<td>Opens the Island warps GUI</td>
 
 <td>-</td>
 
@@ -478,7 +478,7 @@ Commands with an empty permission node means that they are given to players by d
 
 <td>/is withdraw</td>
 
-<td>Withdraws from your island bank.</td>
+<td>Withdraws from the Island bank</td>
 
 <td>-</td>
 

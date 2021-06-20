@@ -242,7 +242,7 @@ Commands with an empty permission node means that they are given to players by d
 
 <td>/is level or /is experience</td>
 
-<td>Displays island level/experience.</td>
+<td>Displays island level / experience</td>
 
 <td>-</td>
 

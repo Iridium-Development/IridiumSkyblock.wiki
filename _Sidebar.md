@@ -13,7 +13,7 @@
     *   [Blockvalues.yml (WIP)](Blockvalues.yml)
     *   [Boosters.yml (WIP)](Boosters.yml)
     *   [Commands.yml (WIP)](Commands.yml)
-    *   [Config.yml (WIP)](Config.yml)
+    *   [Configuration.yml (WIP)](Configuration.yml)
     *   [Inventories.yml (WIP)](Inventories.yml)
     *   [Missions.yml (WIP)](Missions.yml)
     *   [Schematics.yml (WIP)](Schematics.yml)

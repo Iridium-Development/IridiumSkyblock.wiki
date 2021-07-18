@@ -17,4 +17,4 @@ If you have no idea how YAML works, we highly recommend reading [this tutorial](
 | schematics.yml | In this config file, you will be able to change where the player will spawn once the schematic is pasted, the schematic's biome, as well as how the island create GUI will look like. |
 | shop.yml | In this config file, you will be able to change which items can be sold or bought. |
 | sql.yml | In this config file, you will be able to change the type of database that the plugin will use. |
-| boosters.yml | In this config file, you will be able to enable, disable, or change the name, cost, as well as how each of the upgrades will look like in the GUI. It is also possible to add more levels to the upgrades. |
+| upgrades.yml | In this config file, you will be able to enable, disable, or change the name, cost, as well as how each of the upgrades will look like in the GUI. It is also possible to add more levels to the upgrades. |

@@ -11,7 +11,7 @@ If you have no idea how YAML works, we highly recommend reading [this tutorial](
 | commands.yml | In this config file, you will be able to enable, disable, as well as change each of the commands' description, alias and permission node. |
 | configuration.yml | In this config file, you will be able to change the plugin's functionality.  |
 | inventories.yml | In this config file, you will be able to change how each of the plugin's GUIs (excluding those that has their own dedicated config file) will look like. |
-| inventories.yml | In this config file, you will be able to change the plugin's messages. |
+| messages.yml | In this config file, you will be able to change the plugin's messages. |
 | missions.yml | In this config file, you will be able to change the name, task to be completed, type of mission, reward, as well as how each of the missions will look like in the GUI. |
 | permissions.yml | In this config file, you will be able to change how the permissions GUI will look like. |
 | schematics.yml | In this config file, you will be able to change where the player will spawn once the schematic is pasted, the schematic's biome, as well as how the island create GUI will look like. |

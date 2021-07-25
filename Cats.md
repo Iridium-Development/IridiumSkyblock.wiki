@@ -1,1 +1,1 @@
-[![forthebadge](https://forthebadge.com/images/badges/contains-cat-gifs.svg)]
+![forthebadge](https://forthebadge.com/images/badges/contains-cat-gifs.svg)

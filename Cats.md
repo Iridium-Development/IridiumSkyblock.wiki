@@ -1,1 +1,0 @@
-[![forthebadge](https://forthebadge.com/images/badges/contains-cat-gifs.svg)](https://www.thesprucepets.com/why-cats-are-better-than-dogs-554880)

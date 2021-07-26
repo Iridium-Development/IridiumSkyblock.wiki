@@ -1,4 +1,4 @@
-## Blockvalues.yml
+## Commands.yml
 In this config file, you can change the commands' description, alias, permission node, and will also allow you to disable them. If you have any questions, please feel free to ask on our [discord server.](https://discord.gg/6mdyZbuSDk)
 
 ---

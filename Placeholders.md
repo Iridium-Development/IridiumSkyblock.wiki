@@ -31,4 +31,5 @@ If you have **PlaceholderAPI** installed, you need to wrap the placeholder with 
 |iridiumskyblock_current_island_bank_experience|This will return the total amount of experience in the bank of the island you are currently on.
 |iridiumskyblock_current_island_bank_crystals|This will return the total amount of crystals in the bank of the island you are currently on.
 |iridiumskyblock_current_island_bank_money|This will return the total amount of money in the bank of the island you are currently on.
+|iridiumskyblock_island_top_#_name|Wherein `#` is the placement in the island top. This will return the name of the top `#` island.
 

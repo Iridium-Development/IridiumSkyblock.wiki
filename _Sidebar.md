@@ -1,27 +1,10 @@
-<p align="center"><img src="https://camo.githubusercontent.com/f7f72094e4e4a6106db70023ea3682dff3fef19e/68747470733a2f2f7777772e737069676f746d632e6f72672f646174612f7265736f757263655f69636f6e732f36322f36323438302e6a70673f31353436363939343532" width="85" height="85" title="IridiumSkyblock" data-canonical-src="https://www.spigotmc.org/data/resource_icons/62/62480.jpg?1546699452"></p>
+<p align="center"><img src="https://i.imgur.com/wHxBM8X.png" width="85" height="85" title="IridiumMobCoins"></p>
 
-## [](#iridiumskyblock)IridiumSkyblock
+## [](#iridiummobcoins)IridiumMobCoins
 
 *   [Home](Home)
-*   [FAQ (WIP)](FAQ)
-*   [API (WIP)](API)
-*   [Commands and Permissions](Commands-and-Permissions)
-*   [XMaterials](https://toolkit.savagelabs.net/tools/xmaterial)
-*   [Placeholders](Placeholders)
-*   [Configurations](Getting-Started)
-    *   [Getting Started](Getting-Started)
-    *   [Blockvalues.yml](Blockvalues.yml)
-    *   [Boosters.yml (WIP)](Boosters.yml)
-    *   [Commands.yml](Commands.yml)
-    *   [Configuration.yml](Configuration.yml)
-    *   [Inventories.yml (WIP)](Inventories.yml)
-    *   [Missions.yml (WIP)](Missions.yml)
-    *   [Schematics.yml (WIP)](Schematics.yml)
-    *   [Shop.yml (WIP)](Shop.yml)
-    *   [Upgrades.yml (WIP)](Upgrades.yml)
-
 * * *
 
-More help is available on IridiumSkyblock's Discord (Click the logo for invite link):
+More help is available on IridiumMobCoins's Discord (Click the logo for invite link):
 
-<p align="center"><a href="https://discord.gg/6mdyZbuSDk" rel="nofollow"><img src="https://camo.githubusercontent.com/06069388465da8e26384e842e298edba5570421e/68747470733a2f2f646973636f72646170702e636f6d2f6173736574732f65343932333539346536393461323135343261343839343731656366666135302e737667" alt="IridiumSkyblock's Discord" data-canonical-src="https://discordapp.com/assets/e4923594e694a21542a489471ecffa50.svg" width="150px"></a></p>
+<p align="center"><a href="https://discord.gg/6mdyZbuSDk" rel="nofollow"><img src="https://camo.githubusercontent.com/06069388465da8e26384e842e298edba5570421e/68747470733a2f2f646973636f72646170702e636f6d2f6173736574732f65343932333539346536393461323135343261343839343731656366666135302e737667" alt="IridiumMobCoins's Discord" data-canonical-src="https://discordapp.com/assets/e4923594e694a21542a489471ecffa50.svg" width="150px"></a></p>

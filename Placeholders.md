@@ -1,47 +1,52 @@
 
-### Please install [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) or [MVdWPlaceholderAPI](https://www.spigotmc.org/resources/mvdwplaceholderapi.11182/) to use these placeholders.  
-
-If you have **PlaceholderAPI** installed, you need to wrap the placeholder with percentage signs, here's an example: `%iridiumskyblock_island_value%` and if you are using **MVdWPlaceholderAPI,** you need to wrap the placeholder with a curly bracket, here's an example: `{iridiumskyblock_island_value}`. Placeholders with `#` should be replaced with the island's ranking on the island top, here's an example: `%iridiumskyblock_island_top_1_name%`.
-
-***Important Note:*** **There are no ecloud extensions for IridiumSkyblock in PlaceholderAPI. This simply means that you *don't* have to do `/papi ecloud download <extension>`. The placeholders will simply work. Doing the command might even *break* the placeholders. You have been warned.**
 
 
-|Placeholder   |   Description| 
-| ------------ | ------------ |
-|iridiumskyblock_island_value|This will return the island's total value.
-|iridiumskyblock_island_biome|This will return the island's selected biome.|
-|iridiumskyblock_island_level|This will return the island's total level.
-|iridiumskyblock_island_rank|This will return the island's rank in the island top.
-|iridiumskyblock_island_name|This will return the island's name.
-|iridiumskyblock_island_owner|This will return the island owner's name.
-|iridiumskyblock_island_experience|This will return the amount of experience the island currently has.
-|iridiumskyblock_island_experience_required|This will return how much experience is required for the next level.
-|iridiumskyblock_island_experience_remaining|This will return how much remaining experience is needed to level up.
-|iridiumskyblock_island_bank_experience|This will return the island's total experience in the bank.
-|iridiumskyblock_island_bank_crystals|This will return the island's total amount of crystals in the bank.
-|iridiumskyblock_island_bank_money|This will return the island's total amount of money in the bank.
-|iridiumskyblock_island_members|This will return the number of members on the island.
-|iridiumskyblock_current_name|This will return the name of the island you are currently on.
-|iridiumskyblock_current_owner|This will return the name of the owner of the island you are currently on.
-|iridiumskyblock_current_rank|This will return the rank of the island you are currently on.
-|iridiumskyblock_current_level|This will return the level of the island you are currently on.
-|iridiumskyblock_current_value |This will return the value of the island you are currently on.
-|iridiumskyblock_current_experience|This will return the experience of the island you are currently on.
-|iridiumskyblock_current_experience_required|This will return the experience required to level up on the island you are currently on.
-|iridiumskyblock_current_experience_remaining|This will return the experience remaining to level up on the island you are currently on.
-|iridiumskyblock_current_bank_experience|This will return the total amount of experience in the bank of the island you are currently on.
-|iridiumskyblock_current_bank_crystals|This will return the total amount of crystals in the bank of the island you are currently on.
-|iridiumskyblock_current_bank_money|This will return the total amount of money in the bank of the island you are currently on.
-|iridiumskyblock_current_members|This will return the number of members on the island you are currently on.
-|iridiumskyblock_island_top_#_name|This will return the name of the top `#` island.
-|iridiumskyblock_island_top_#_owner|This will return the name of the owner of the top `#` island.
-|iridiumskyblock_island_top_#_rank|This will return the rank of the top `#` island.
-|iridiumskyblock_island_top_#_level|This will return the level of the top `#` island.
-|iridiumskyblock_island_top_#_value |This will return the value of the top `#` island.
-|iridiumskyblock_island_top_#_experience|This will return the experience of the top `#` island.
-|iridiumskyblock_island_top_#_experience_required|This will return the experience required to level up on the top `#` island.
-|iridiumskyblock_island_top_#_experience_remaining|This will return the experience remaining to level up on the top `#` island.
-|iridiumskyblock_island_top_#_bank_experience|This will return the total amount of experience in the bank of the top `#` island.
-|iridiumskyblock_island_top_#_bank_crystals|This will return the total amount of crystals in the bank of the top `#` island.
-|iridiumskyblock_island_top_#_bank_money|This will return the total amount of money in the bank of the top `#` island.
-|iridiumskyblock_island_top_#_members|This will return the number of members on the top `#` island.
+# Please install [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) or [MVdWPlaceholderAPI](https://www.spigotmc.org/resources/mvdwplaceholderapi.11182/) to use these placeholders.  
+
+**Important Note:** There are no ecloud extensions for IridiumSkyblock in PlaceholderAPI. This simply means that you *don't* have to do `/papi ecloud download <extension>`. The placeholders will simply work. Doing the command might has a chance of breaking these placeholders.
+
+---
+### Placeholder prefix
+There are currently three prefixes for all of IridiumSkyblock's placeholders, these are `iridiumskyblock_island_`, `iridiumskyblock_current_`, and `iridiumskyblock_island_top_#_`. This is to tell the plugin how the placeholder will be parsed. 
+
+`iridiumskyblock_island_` will show the placeholder result for the player's own island.
+`iridiumskyblock_current_` will show the placeholder result for the island that the player is currently on.
+`iridiumskyblock_island_top_#_` will show the placeholder result for the island top `#`.
+
+**Important things to consider:**
+
+* If you have **PlaceholderAPI** installed, you need to wrap the placeholder with percentage signs, here's an example: `%iridiumskyblock_island_value%`.
+
+* If you are using **MVdWPlaceholderAPI,** you need to wrap the placeholder with a curly bracket, here's an example: `{iridiumskyblock_island_value}`. 
+
+* Placeholders with `#` should be replaced with the island's ranking on the island top, here's an example: `%iridiumskyblock_island_top_1_name%`.
+
+* Placeholders with `upgradeType` should be replaced with the type of upgrade. Currently, you can replace it with `blocklimit`, `member`, `size`, `warp`, and `generator`.
+
+The main takeaway from this is that the "format" of the placeholders look like "`prefix_placeholder`", or to give an example: "`iridiumskyblock_island_value`".
+
+---
+
+### List of Placeholders
+
+|   Placeholder   |   Description   | 
+| --------------- | --------------- |
+|name|This will return the island's name.
+|owner|This will return the island owner's name.
+|rank|This will return the island's rank in the island top.
+|level|This will return the island's total level.
+|value|This will return the island's total value.
+|members|This will return the number of members on the island.
+|experience|This will return the amount of experience the island currently has.
+|experience_required|This will return how much experience is required for the next level.
+|experience_remaining|This will return how much remaining experience is needed to level up.
+|overworld_biome|This will return the island's selected biome in the overworld.|
+|nether_biome|This will return the island's selected biome in the nether.|
+|end_biome|This will return the island's selected biome in the end.|
+|bank_experience|This will return the island's total experience in the bank.
+|bank_crystals|This will return the island's total amount of crystals in the bank.
+|bank_money|This will return the island's total amount of money in the bank.
+|upgrade_`upgradeType`_level|This will return the island's upgrade level of the specified upgradeType. 
+|upgrade_member_amount|This will return the max amount of island members that the island can get.
+|upgrade_warp_amount|This will return the max amount of island warps that the island can get.
+|upgrade_size_dimensions|This will return the island's size dimensions. 

@@ -1,1 +1,1 @@
-Anyone is welcome to add or edit content on the IridiumSkyblock wiki, all we ask is that you keep content accurate, helpful, and relevant. Pls dont change things with bad words.
+Anyone is welcome to add or edit the content on the IridiumSkyblock wiki, all we ask is that you keep content accurate, helpful, and relevant.

@@ -1,4 +1,4 @@
-## Why do I keep on getting errors in the console telling me IridiumSkyblock is disabled?
+### Why do I keep on getting errors in the console telling me IridiumSkyblock is disabled?
 - **You don't have [Vault](https://www.spigotmc.org/resources/vault.34315/) installed**
 
 [Vault](https://www.spigotmc.org/resources/vault.34315/) is one of the plugins' dependencies and it's required in ordfor the plugin to start.

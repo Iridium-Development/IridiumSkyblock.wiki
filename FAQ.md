@@ -1,13 +1,13 @@
 # Table of Contents
-- Why do I keep on getting errors in the console telling me IridiumSkyblock is disabled?
-- How do I edit the Cobblestone Generator?
-- How do I edit the default Island Size?
-- How do I edit the items in the chest?
-- How do I import WorldEdit schematics?
-- How do I edit the distance between islands?
-- How do I reset all player data?
-- How can I limit certain blocks such as hoppers on people's islands?
-- How can I remove the block limits upgrade?
+- [Why do I keep on getting errors in the console telling me IridiumSkyblock is disabled?](https://github.com/Iridium-Development/IridiumSkyblock/wiki/FAQ#why-do-i-keep-on-getting-errors-in-the-console-telling-me-iridiumskyblock-is-disabled)
+- [How do I edit the Cobblestone Generator?](https://github.com/Iridium-Development/IridiumSkyblock/wiki/FAQ#how-do-i-edit-the-cobblestone-generator)
+- [How do I edit the default Island Size?](https://github.com/Iridium-Development/IridiumSkyblock/wiki/FAQ#how-do-i-edit-the-default-island-size)
+- [How do I edit the items in the chest?](https://github.com/Iridium-Development/IridiumSkyblock/wiki/FAQ#how-do-i-edit-the-items-in-the-chest)
+- [How do I import WorldEdit schematics?](https://github.com/Iridium-Development/IridiumSkyblock/wiki/FAQ#how-do-i-import-worldedit-schematics)
+- [How do I edit the distance between islands?](https://github.com/Iridium-Development/IridiumSkyblock/wiki/FAQ#how-do-i-edit-the-distance-between-islands)
+- [How do I reset all player data?](https://github.com/Iridium-Development/IridiumSkyblock/wiki/FAQ#how-do-i-reset-all-player-data)
+- [How can I limit certain blocks such as hoppers on people's islands?](https://github.com/Iridium-Development/IridiumSkyblock/wiki/FAQ#how-can-i-limit-certain-blocks-such-as-hoppers-on-peoples-islands)
+- [How can I remove the block limits upgrade?](https://github.com/Iridium-Development/IridiumSkyblock/wiki/FAQ#how-can-i-remove-the-block-limits-upgrade)
 
 _If your question is not here, please ask in the [Discord](https://discord.gg/6HJ73mWE7P)._
 

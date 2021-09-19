@@ -63,7 +63,7 @@ blockLimitUpgrade:
   enabled: false
   - Remove all the blocks `blockLimitUpgrade.upgrades.limits` and replace it with `{}`.
 
-```
+```yml
   upgrades:
     1:
       money: 1000

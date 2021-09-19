@@ -58,9 +58,9 @@
 ## How can I remove the block limits upgrade?
 - Steps for removing the block limits:
   - Under `blockLimitUpgrade`, change `enabled: true` to `enabled: false`.
-```yml
+yml
 blockLimitUpgrade:
-  enabled: false```
+  enabled: false
   - Remove all the blocks `blockLimitUpgrade.upgrades.limits` and replace it with `{}`.
 
 `  upgrades:`

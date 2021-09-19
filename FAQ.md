@@ -56,12 +56,12 @@
   - Inside `upgrades.yml`, under `blockLimitUpgrade.upgrades`, you will be able to change certain block limits, wherein "1" is the default block limits.
 
 ## How can I remove the block limits upgrade?
-- Under `blockLimitUpgrade`, change `enabled: true` to `enabled: false`.
+1. Under `blockLimitUpgrade`, change `enabled: true` to `enabled: false`.
 ```yml
 blockLimitUpgrade:
   enabled: false
 ```
-  - Remove all the blocks `blockLimitUpgrade.upgrades.limits` and replace it with `{}`.
+2. Remove all the blocks `blockLimitUpgrade.upgrades.limits` and replace it with `{}`.
 ```yml
   upgrades:
     1:

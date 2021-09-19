@@ -82,3 +82,5 @@ blockLimitUpgrade:
       crystals: 15
       limits: {}
 ```
+
+_FAQ taken from the Discord server, uploaded by @srnyx with love <3_

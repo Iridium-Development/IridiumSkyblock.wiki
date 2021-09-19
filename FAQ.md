@@ -34,3 +34,19 @@
   - Save the schematic by doing `/is saveschematic <schematic name>`. The file will be saved in `/plugins/IridiumSkyblock/schematics/`
   - Edit `plugins/IridiumSkyblock/schematics.yml` and add your schematic there.
   - Reload the plugin using `/is reload`
+- Note: Some tile blocks or new blocks might not appear on your island. There are still no known fixes for this as of the time of writing this (26-08-21). However, there are plans to switch from using `.iridiumschem` to `.schem`, but we can't give any ETAs
+
+## How do I edit the distance between islands?
+- Inside `config.yml`, you can change `distance: 151`, to something you want.
+- Please note that this must be higher than the default island size. Pre-existing islands will not be affected.
+
+## How do I reset all player data?
+- Manual Reset:
+  - Stop the server.
+  - Delete IridiumSkyblock's world folders.
+  - Delete `iridiumskyblock.db`.
+- Using a command:
+  - Use the command `/is clearalldata`.
+  - A confirmation gui will appear and if accepted, all player data will be reset.
+  - This will only clear player data and will not reset the world unless manually deleted.
+-  Note: This will reset all data and unless a backup has been made, it cannot be recovered, please proceed with caution.

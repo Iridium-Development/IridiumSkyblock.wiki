@@ -11,8 +11,6 @@ This plugin requires Spigot or one of Spigot's forks to run, we recommend using 
 
 If one of your configs is invalid, the plugin will disable itself. We recommend using a [YAML Checker](https://yamlchecker.com/) to check whether your config file is valid or not.
 
-
-
 ### How do I edit the Cobblestone Generator?
 - **You can edit it in `upgrades.yml`**
 

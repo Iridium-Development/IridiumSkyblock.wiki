@@ -68,4 +68,5 @@ blockLimitUpgrade:
     1:
       money: 1000
       crystals: 15
-      limits: {}```
+      limits: {}
+```

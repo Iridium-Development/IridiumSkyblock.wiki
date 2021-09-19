@@ -3,7 +3,7 @@
 ## [](#iridiumskyblock)IridiumSkyblock
 
 *   [Home](Home)
-*   [FAQ (WIP)](FAQ)
+*   [FAQ](FAQ)
 *   [API (WIP)](API)
 *   [Commands and Permissions](Commands-and-Permissions)
 *   [XMaterials](https://toolkit.savagelabs.net/tools/xmaterial)

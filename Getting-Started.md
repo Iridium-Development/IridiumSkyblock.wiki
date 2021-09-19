@@ -14,6 +14,7 @@ If you have no idea how YAML works, we highly recommend reading [this tutorial](
 | messages.yml | In this config file, you will be able to change the plugin's messages. |
 | missions.yml | In this config file, you will be able to change the name, task to be completed, type of mission, reward, as well as how each of the missions will look like in the GUI. |
 | permissions.yml | In this config file, you will be able to change how the permissions GUI will look like. |
+| placeholders.yml | Change how placeholders will show for values that are N/A or 0. |
 | schematics.yml | In this config file, you will be able to change where the player will spawn once the schematic is pasted, the schematic's biome, as well as how the island create GUI will look like. |
 | shop.yml | In this config file, you will be able to change which items can be sold or bought. |
 | sql.yml | In this config file, you will be able to change the type of database that the plugin will use. |

@@ -83,4 +83,4 @@ blockLimitUpgrade:
       limits: {}
 ```
 
-_FAQ taken from the Discord server, uploaded by @srnyx with love <3_
+_FAQ taken from the Discord server, uploaded by [@srnyx](https://github.com/srnyx) with love <3_

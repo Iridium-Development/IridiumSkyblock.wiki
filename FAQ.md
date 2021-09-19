@@ -1,3 +1,16 @@
+# Table of Contents
+- Why do I keep on getting errors in the console telling me IridiumSkyblock is disabled?
+- How do I edit the Cobblestone Generator?
+- How do I edit the default Island Size?
+- How do I edit the items in the chest?
+- How do I import WorldEdit schematics?
+- How do I edit the distance between islands?
+- How do I reset all player data?
+- How can I limit certain blocks such as hoppers on people's islands?
+- How can I remove the block limits upgrade?
+
+_If your question is not here, please ask in the [Discord](https://discord.gg/6HJ73mWE7P)._
+
 ## Why do I keep on getting errors in the console telling me IridiumSkyblock is disabled?
 - You don't have [Vault](https://www.spigotmc.org/resources/vault.34315/) installed
   - [Vault](https://www.spigotmc.org/resources/vault.34315/) is one of the plugins' dependencies and it's required in ordfor the plugin to start.

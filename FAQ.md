@@ -12,7 +12,7 @@ This plugin requires Spigot or one of Spigot's forks to run, we recommend using 
 If one of your configs is invalid, the plugin will disable itself. We recommend using a [YAML Checker](https://yamlchecker.com/) to check whether your config file is valid or not.
 
 ### How do I edit the Cobblestone Generator?
-**You can edit it in `upgrades.yml`**
+- **You can edit it in `upgrades.yml`**
 
 Inside `upgrades.yml`, under `oresUpgrade`, you will be able to see the cobblestone generator's ore chance and the price for upgrades among other things.
 

@@ -53,6 +53,7 @@ _If your question is not here, please ask in the [Discord](https://discord.gg/6H
 
 ## How do I edit the distance between islands?
 - Inside `config.yml`, you can change `distance: 151`, to something you want.
+
 **Note:** This must be higher than the default island size. Pre-existing islands will not be affected.
 
 ## How do I reset all player data?
